@@ -3,6 +3,6 @@
 
 ***
 
-[[ Prev | week02_topic02 ]] | [[ Top | week02_topic03 ]]
+[[ Prev | week02_topic01 ]] | [[ Top | week02_topic02 ]]
 
 [[Home | week02 ]]
