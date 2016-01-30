@@ -3,6 +3,6 @@
 
 ***
 
-[[ Prev | week02_topic01 ]] | [[ Top | week02_topic02 ]]
+[[ Prev | setup_python_koans ]] | [[ Top | week02_topic02 ]]
 
 [[Home | week02 ]]
