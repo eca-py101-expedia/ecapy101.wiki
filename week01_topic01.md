@@ -16,6 +16,6 @@
 
 ***
 
-[[ Top | week01_topic01 ]] | [[ Next | week01_topic02 ]]
+[[ Top | week01_topic01 ]]
 
 [[ Home | week01 ]]
