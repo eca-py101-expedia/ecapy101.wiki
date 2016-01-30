@@ -41,7 +41,7 @@ Or
 
     click the download_koans_ link
 
-.. _download_koans: https://github.com/mschober/ecapy101/blob/master/week2/python_koans-c8bccabb.zip
+.. _download_koans: https://github.com/mschober/ecapy101/blob/master/week2/python_koans-9f2d8bea.zip
 
 Installing Python Koans
 -----------------------
