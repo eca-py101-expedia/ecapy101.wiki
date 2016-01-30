@@ -1,5 +1,5 @@
 ### Setting up python koans
-* [ Python Koans github ](https://github.com/gregmalcolm/python_koans#python-koans)
+* [ Python Koans github ](setup_python_koans)
 
 ***
 
