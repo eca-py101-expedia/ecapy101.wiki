@@ -2,12 +2,6 @@
 Python Koans
 ============
 
-.. image:: https://travis-ci.org/gregmalcolm/python_koans.png?branch=master
-   :target: http://travis-ci.org/gregmalcolm/python_koans
-
-Python Koans is a port of Edgecase's "Ruby Koans" which can be found
-at http://rubykoans.com/.
-
 .. image:: http://i442.photobucket.com/albums/qq150/gregmalcolm/PythonKoansScreenshot.png
 
 Python Koans is an interactive tutorial for learning the Python programming
@@ -48,33 +42,6 @@ Installing Python Koans
 
 Aside from downloading or checking out the latest version of Python Koans, you
 need to install the Python interpreter.
-
-At this time of writing, there are two versions of the Python Koans:
-
-* one for use with Python 2.7 (earlier versions are no longer supported)
-* one for Python 3.1+
-
-You should be able to work with newer Python versions, but older ones will
-likely give you problems.
-
-You can download Python from here:
-
-    http://www.python.org/download
-
-After installing Python make sure the folder containing the python executable
-is in the system path. In other words, you need to be able to be able to run
-Python from a command console. With Python 2 it will be called `python`
-or `python.exe` depending on the operating system. For Python 3 it will either
-be `python3` or for windows it will be `python.exe`.
-
-If you have problems, this may help:
-
-    http://www.python.org/about/gettingstarted
-
-Windows users may also want to update the line in the batch file `run.bat` to
-set the python path::
-
-    SET PYTHON_PATH=C:\Python27
     
 If you're still having troubles getting python on the path take a look at the walkthrough. 
 
@@ -95,11 +62,7 @@ koans\\python_VERSION folder and run::
 
     python contemplate_koans.py
 
-or::
-
-    python3 contemplate_koans.py
-
-In my case I'm using Python 3 with windows, so I fire up my command
+In my case I'm using Python with windows, so I fire up my command
 shell (cmd.exe) and run this:
 
 .. image:: http://i442.photobucket.com/albums/qq150/gregmalcolm/GettingStarted.png
@@ -134,26 +97,6 @@ Content
 The Python Koans is a made up of about 2/3 Ruby Koans ported material and 1/3
 Python specific tests. The content ported from Ruby Koans includes all the
 assignment projects.
-
-Content for Python 3 is a little different to the Python 2 flavor due to big
-changes between the two different versions of the language.  For example, in
-the Python 2 variant the differences between old and new style classes are
-covered. This loses relevance in in the Python 3 version, but there are some
-extra tests covering new functionality.
-
-
-Finding More Koan Projects
---------------------------
-
-There are number of other great Koan projects out there for various languages
-and frameworks. Most of them can be found in github. Also there is a little
-koans activity on bitbucket.
-
-* Github koan projects:
-    https://github.com/search?q=koans&ref=cmdform
-
-* Bitbucket koan projects:
-    https://bitbucket.org/repo/all?name=koans
 
 Acknowledgments
 ---------------
