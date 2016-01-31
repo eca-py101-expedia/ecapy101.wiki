@@ -16,6 +16,4 @@
 
 ***
 
-[[ Top | week01_topic01 ]]
-
 [[ Home | week01 ]]
