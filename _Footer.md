@@ -2,4 +2,4 @@
 
 [:snake:](../../) Python101
 
-[[ Home | Home ]]
+[[:house:|Home]] WikiHome
