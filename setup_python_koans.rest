@@ -25,6 +25,6 @@ a taste of Test Driven Development (TDD).
 
 ----
 
-`Next <../week02_topic02>`_
+`Next <week02_topic02>`_
 
 `Home <../>`_
