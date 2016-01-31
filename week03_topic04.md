@@ -3,12 +3,20 @@
 * The first several illustrate pythons flexible string options.
 
 ```python
-test_double_quoted_strings_are_strings
-test_single_quoted_strings_are_also_strings
-test_triple_quote_strings_are_also_strings
-test_triple_single_quotes_work_too
-test_raw_strings_are_also_strings
-test_use_single_quotes_to_create_string_with_double_quotes
+""".
+What is the Exception that is thrown when you call a method that does
+not exist?
+
+Hint: launch python command console and try the code in the 
+block below.
+
+Don't worry about what 'try' and 'except' do, we'll talk about
+this later
+"""
+try:
+    None.some_method_none_does_not_know_about()
+except Exception as ex:.
+    print ex, type(ex)
 ```
 
 * Starting on this koan
