@@ -1,4 +1,4 @@
-### Prepping this weeks Koans
+## Prepping this weeks Koans
 * Start a command prompt or terminal.
 * Navigate to your class directory.
     * HINT: you can fist navigate there in explorer.
