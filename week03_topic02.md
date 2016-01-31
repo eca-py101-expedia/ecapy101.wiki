@@ -13,4 +13,4 @@ koans/about_lists.py
 koans/about_list_assignments.py
 ```
 
-[[ Prev | week03_topic01 ]] | [[ Next | week03_topic02 ]]
+[[ Prev | week03_topic01 ]] | [[ Next | week03_topic03 ]]
