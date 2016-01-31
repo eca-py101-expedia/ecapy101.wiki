@@ -23,6 +23,11 @@ triangle is equilateral, isosceles or scalene.
 As well as being a great way to learn some Python, it is also a good way to get
 a taste of Test Driven Development (TDD).
 
+----
+
+`Next <../week02_topic02>`_
+
+`Home <../>`_
 
 Downloading Python Koans
 ------------------------
@@ -37,6 +42,12 @@ Or
 
 .. _download_koans: https://github.com/mschober/ecapy101/raw/master/week2/python_koans-9f2d8bea.zip
 
+----
+
+`Prev <../week02_topic02>`_ | `Next <../week02_topic03>`_
+
+`Home <../>`_
+
 Installing Python Koans
 -----------------------
 
@@ -47,6 +58,11 @@ If you're still having troubles getting python on the path take a look at the wa
 
     `Setting windows python path screenshot walkthrough. <setting_python_path_windows.md>`_
 
+----
+
+`Prev <../week02_topic03>`_ | `Next <../week02_topic04>`_
+
+`Home <../>`_
 
 Getting Started
 ---------------
@@ -76,6 +92,12 @@ of .\\koans\\about_asserts.py. This one is easy, just change False to True to
 make the test pass.
 
 .. image:: http://i442.photobucket.com/albums/qq150/gregmalcolm/DebuggingPython.png
+
+----
+
+`Prev <../week02_topic04>`_ | `Next <../week02_topic05>`_
+
+`Home <../>`_
 
 Getting the Most From the Koans
 -------------------------------
@@ -111,7 +133,3 @@ FPIP. So here's a little plug for their very cool Python podcast:
 
   http://frompythonimportpodcast.com/
 
-
-`Next <../week02_topic02>`_
-
-`Home <../>`_
