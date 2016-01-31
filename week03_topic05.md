@@ -1,5 +1,5 @@
-### :no_entry_sign: about_none  
-
+### :vertical_traffic_light: about_control_statements  
+ 
 * `None` is a difficult topic. 
 * In other languages it is often called `null`.
 * Nonetheless it is important to understand how to handle *empty* or non-existent.
