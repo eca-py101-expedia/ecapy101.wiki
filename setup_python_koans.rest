@@ -33,7 +33,7 @@ a taste of Test Driven Development (TDD).
 Downloading Python Koans
 ------------------------
 
-If you running subversion
+If running subversion
 
     svn checkout  https://github.com/mschober/ecapy101/trunk/week2/python_koans
 
