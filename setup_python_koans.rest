@@ -1,5 +1,5 @@
 ============
-Python Koans
+What is Python Koans
 ============
 
 .. image:: http://i442.photobucket.com/albums/qq150/gregmalcolm/PythonKoansScreenshot.png
