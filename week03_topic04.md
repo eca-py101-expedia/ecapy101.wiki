@@ -1,4 +1,4 @@
-### :no_entry_sign: about_none  
+## :no_entry_sign: about_none  
 
 * `None` is a difficult topic. 
 * In other languages it is often called `null`.
