@@ -1,6 +1,9 @@
 ### about_none
 
-* The first several illustrate pythons flexible string options.
+* `None` is a difficult topic. 
+* In other languages it is often called `null`.
+* Nonetheless it is important to understand how to handle *empty* or non-existent.
+* These exercises will walk you through it.
 
 ```python
 """.
