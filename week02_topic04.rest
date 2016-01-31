@@ -30,6 +30,6 @@ make the test pass.
 
 ----
 
-`Prev <week02_topic04>`_ | `Next <week02_topic05>`_
+`Prev <week02_topic03>`_ | `Next <week02_topic05>`_
 
 `Home <./>`_
