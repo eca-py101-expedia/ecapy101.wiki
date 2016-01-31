@@ -1,1 +1,3 @@
-[[ Home | Home ]] - [[ Week 2 | week02 ]]
+[[ Home | Home ]]
+
+Expedia Code Academy :bug: 
