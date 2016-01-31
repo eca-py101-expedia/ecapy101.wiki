@@ -43,6 +43,13 @@ def"
 len(string)
 ```
 
+* If you calculated `7`, pat yourself on the back.
+* If not, lets break it down.
+    * 3 for "abc"
+    * 1 for "\n"
+    * 3 for "def"
+    * 0 for "\"
+
 
 
 [[ Prev | week03_topic01 ]] | [[ Next | week03_topic03 ]]
