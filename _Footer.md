@@ -1,3 +1,1 @@
-[[ Home | Home ]]
-
-Expedia Code Academy :bug: 
+[[ Home | Home ]] - Python101 by Expedia Code Academy :bug: 
