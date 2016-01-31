@@ -1,5 +1,5 @@
-### about_strings
-
+### :violin: about_strings
+ 
 * The first several illustrate pythons flexible string options.
 
 ```python
