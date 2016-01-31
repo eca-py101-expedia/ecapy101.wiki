@@ -14,6 +14,6 @@ Or
 
 ----
 
-`Prev <week02_topic02>`_ | `Next <week02_topic03>`_
+`Prev <setup_python_koans>`_ | `Next <week02_topic03>`_
 
 `Home <./>`_
