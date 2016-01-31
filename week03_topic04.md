@@ -5,6 +5,12 @@
 * Nonetheless it is important to understand how to handle *empty* or non-existent.
 * These exercises will walk you through it.
 
+* On this step, do as the comment recommends.
+
+```python
+test_what_exception_do_you_get_when_calling_nonexistent_methods
+```
+
 ```python
 """.
 What is the Exception that is thrown when you call a method that does
