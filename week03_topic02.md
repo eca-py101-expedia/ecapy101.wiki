@@ -13,7 +13,7 @@ koans/about_lists.py
 koans/about_list_assignments.py
 ```
 
-* Run the koans.
+##### Run the koans
 
 ```python
 python contemplate_koans.py
