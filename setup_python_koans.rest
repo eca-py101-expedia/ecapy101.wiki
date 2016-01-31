@@ -111,8 +111,7 @@ FPIP. So here's a little plug for their very cool Python podcast:
 
   http://frompythonimportpodcast.com/
 
-***
 
-[[ Next | week02_topic02 ]]
+`Next <../week02_topic02>`_
 
-[[ Home | week02 ]]
+`Home <../>`_
