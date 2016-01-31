@@ -1,1 +1,5 @@
-[[ Home | Home ]] - Python101 by Expedia Code Academy :bug: 
+[:bug:](https://confluence/display/ecptech/Expedia+Code+Academy) Expedia Code Academy
+
+[:snake:](../../) Python101
+
+[[ Home | Home ]]
