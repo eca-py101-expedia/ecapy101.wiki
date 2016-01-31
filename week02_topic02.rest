@@ -15,5 +15,3 @@ Or
 ----
 
 `Prev <setup_python_koans>`_ | `Next <week02_topic03>`_
-
-`Home <./>`_
