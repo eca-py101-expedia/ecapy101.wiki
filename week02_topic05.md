@@ -33,3 +33,9 @@ FPIP. So here's a little plug for their very cool Python podcast:
 
   http://frompythonimportpodcast.com/
 
+----
+
+`Prev <week02_topic04>`_
+
+`Home <./>`_
+
