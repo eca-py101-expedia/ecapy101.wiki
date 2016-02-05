@@ -14,6 +14,8 @@
     3. Create a new user variable 'PATH' value: %PYTHON27_HOME%;%PYTHON27_HOME%\Scripts
     4. win key -> cmd -> python -V
 
+> Note: For both 64bit installs and 32bit installs there is a way to include ‘add python to the system path’ in the install steps. For the 64bit install it is a check box. In the older 32bit installer when you are on the screen that allows you to select packages and what not, scroll down to the bottom of the list. In there you’ll see ‘add to system path’ and it is x’ed out. Add it!
+
 ***
 
 [[ Home | week01 ]]
