@@ -4,7 +4,7 @@
 
 * Looking at the list lets distill what the first pass might look like.
 
-###### Lets create an python program that...
+###### Lets create a python program that...
 * Runs from anywhere in the cmd prompt.
     * Add a directory to the path that my scripts can be saved.
     * Need to edit the system variables to include the new directory.
