@@ -6,8 +6,23 @@
 
 ###### Lets create an python program that...
 * Runs from anywhere in the cmd prompt.
+    * Add a directory to the path that my scripts can be saved.
+    * Need to edit the system variables to include the new directory.
+    * Add a python module to the directory with a hello world in it.
+    * Test run the new setup.
 * Has a shortcut on the desktop.
+    * Need to create a new shortcut.
+    * Link the shortcut to the new script.
+    * Test run the shortcut.
 * Can manipulate text input based on parameters.
+    * Determine a use case for text manipulation.
+    * Layout the script.
+    * Implement the steps.
+* While exist in computer:
+    * Try it out!
+    * Make enhancements.
+    * Try it out!
+    * ...
 
 ***
 [[ Prev | week04_topic02 ]] | [[ Next | week04_topic04 ]]
