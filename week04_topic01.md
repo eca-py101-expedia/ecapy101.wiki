@@ -8,4 +8,4 @@
     * [python_koans](https://github.com/mschober/ecapy101/raw/master/week3/python_koans.zip)
     * Unzip the directory.
 
-[[ Next | week03_topic02 ]]
+[[ Next | week04_topic02 ]]
