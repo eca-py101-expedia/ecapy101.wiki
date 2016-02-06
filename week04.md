@@ -1,6 +1,6 @@
 # Table of Contents - week 4
 * [[ Topic 1 | week04_topic01 ]] - The first program
-* [[ Topic 2 | week04_topic02 ]] - 
-* [[ Topic 3 | week04_topic03 ]] - 
-* [[ Topic 4 | week04_topic04 ]] - 
+* [[ Topic 2 | week04_topic02 ]] - Step 1: an idea
+* [[ Topic 3 | week04_topic03 ]] - Step 2: first pass, stubbing it all in
+* [[ Topic 4 | week04_topic04 ]] - Step 3: Runs from anywhere in the cmd prompt
 * [[ Topic 3 | week04_topic03 ]] - Homework
