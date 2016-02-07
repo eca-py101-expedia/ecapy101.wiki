@@ -33,6 +33,8 @@ if __name__ == '__main__':
     raw_input("Press enter to quit...")
 ```
 
+* Try it again.
+
 
 ***
 [[ Prev | week04_topic04 ]] | [[ Next | week04_topic06 ]]
