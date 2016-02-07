@@ -3,6 +3,8 @@
 ###### Determine a use case for text manipulation.
 > One of the first really helpful features of programming is the ability to manipulate otherwise unmanageable amounts of text. Already with the help of word processors, text editors, email clients, and ultimately browsers and most of the internet infrastructure we interact with text parsing. You are most likely comfortable with the find/replace pattern available in most editors. Wouldn't it be nice to find and replace text in several files? Even if this does not entirely intrigue you it will allow us to practice our basic tools and introduce a new tool! **File I/O.**
 
+> Before laying out a new script you need to learn the basics of **reading** and **writing to a file.
+
 ###### Layout the script.
 * Navigate to the system variables editor.
     1. start menu
