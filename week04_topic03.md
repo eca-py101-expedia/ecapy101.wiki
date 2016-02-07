@@ -1,4 +1,4 @@
-## :wolf: Step 2: first pass, stubbing it all in
+## :wolf: Step 2: First pass, stubbing it all out.
 
 > The skill of programming involves syntax, algorithms, functions, classes etc...The art of programming is breaking ideas and metaphor into consumable pieces that can become programs and applications (or even system topologies!). In the first phase the goal is to worry very little about the details and focus more on the end-to-end problem. This is a mantra I still focus on everyday at work.
 
