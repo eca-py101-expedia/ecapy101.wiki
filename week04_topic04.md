@@ -29,20 +29,5 @@
        `cd \`
     3. `hello_world.py`
 
-###### Lets create a python program that...
-* Has a shortcut on the desktop.
-    * Need to create a new shortcut.
-    * Link the shortcut to the new script.
-    * Test run the shortcut.
-* Can manipulate text input based on parameters.
-    * Determine a use case for text manipulation.
-    * Layout the script.
-    * Implement the steps.
-* While exist in computer:
-    * Try it out!
-    * Make enhancements.
-    * Try it out!
-    * ...
-
 ***
 [[ Prev | week04_topic03 ]] | [[ Next | week04_topic05 ]]
