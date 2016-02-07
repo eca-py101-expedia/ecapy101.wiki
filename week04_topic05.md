@@ -29,16 +29,6 @@
        `cd \`
     3. `hello_world.py`
 
-###### Lets create a python program that...
-* Can manipulate text input based on parameters.
-    * Determine a use case for text manipulation.
-    * Layout the script.
-    * Implement the steps.
-* While exist in computer:
-    * Try it out!
-    * Make enhancements.
-    * Try it out!
-    * ...
 
 ***
 [[ Prev | week04_topic04 ]] | [[ Next | week04_topic06 ]]
