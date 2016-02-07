@@ -18,22 +18,18 @@
     2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
 
 ###### Add a python module to the directory with a hello world in it.
+* Create a new module.
     1. Back to the new `scripts` directory in your class folder.
     2. Make a `hello_world.py` and implement it.
     3. Navigate to the `scripts` directory from terminal and test the `hello_world.py`
-    4. [readthedocs](https://docs.python.org/2/faq/windows.html) about running python scripts on windows.
-    5. Navigate to C:\
+* Test run it.
+    1. [readthedocs](https://docs.python.org/2/faq/windows.html) about running python scripts on windows.
+    2. Navigate to C:\
 
-    ```cmd
-    cd \
-    ```
+       `cd \`
+    3. `hello_world.py`
 
 ###### Lets create a python program that...
-* Runs from anywhere in the cmd prompt.
-    * Add a directory to the path that my scripts can be saved.
-    * Need to edit the system variables to include the new directory.
-    * Add a python module to the directory with a hello world in it.
-    * Test run the new setup.
 * Has a shortcut on the desktop.
     * Need to create a new shortcut.
     * Link the shortcut to the new script.
