@@ -1,12 +1,12 @@
-## :wolf: Step 3: Runs from anywhere in the cmd prompt
+## :wolf: Step 4: Has a shortcut on the desktop.
 
-###### Add a directory to the path that my scripts can be saved.
+###### Need to create a new shortcut.
 * Create a scripts directory.
     1. Navigate to your class directory.
     2. Create a new folder `scripts`.
     3. Copy the full path from the address bar.
 
-###### Need to edit the system variables to include the new directory.
+###### Link the shortcut to the new script.
 * Navigate to the system variables editor.
     1. start menu
     2. right-click **my computer**
@@ -17,7 +17,7 @@
     1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
     2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
 
-###### Add a python module to the directory with a hello world in it.
+###### Test run the shortcut.
 * Create a new module.
     1. Back to the new `scripts` directory in your class folder.
     2. Make a `hello_world.py` and implement it.
@@ -30,10 +30,6 @@
     3. `hello_world.py`
 
 ###### Lets create a python program that...
-* Has a shortcut on the desktop.
-    * Need to create a new shortcut.
-    * Link the shortcut to the new script.
-    * Test run the shortcut.
 * Can manipulate text input based on parameters.
     * Determine a use case for text manipulation.
     * Layout the script.
@@ -45,4 +41,4 @@
     * ...
 
 ***
-[[ Prev | week04_topic03 ]] | [[ Next | week04_topic05 ]]
+[[ Prev | week04_topic04 ]] | [[ Next | week04_topic06 ]]
