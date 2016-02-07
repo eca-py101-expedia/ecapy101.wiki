@@ -24,9 +24,9 @@
     4. [readthedocs](https://docs.python.org/2/faq/windows.html) about running python scripts on windows.
     5. Navigate to C:\
 
-```cmd
-
-```
+    ```cmd
+    cd \
+    ```
 
 ###### Lets create a python program that...
 * Runs from anywhere in the cmd prompt.
