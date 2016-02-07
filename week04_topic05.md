@@ -26,7 +26,7 @@
     5. Add a wait for user wrapper to the hello world and the system arguments.
 
 ```python
-import time, sys
+import sys
 
 if __name__ == '__main__':
     print "Hello World!\n", sys.argv
