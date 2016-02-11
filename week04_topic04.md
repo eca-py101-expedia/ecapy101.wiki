@@ -2,7 +2,7 @@
 
 ###### Add a directory to the path that my scripts can be saved.
 * Create a scripts directory.
-    1. Navigate to your class directory.
+    1. Navigate to your class directory in windows explorer.
     2. Create a new folder `scripts`.
     3. Copy the full path from the address bar.
 
