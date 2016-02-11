@@ -14,7 +14,7 @@
     4. *advanced system properties*
     5. *Environment Variables*
 * Add the directory to the path for the local user.
-    1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
+    1. Create a new user variable 'SCRIPTS_HOME' value: `C:\<path>\<to>\<yourclass>\scripts` (<--- **paste**)
     2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
 
 ###### Add a python module to the directory with a hello world in it.
