@@ -15,11 +15,11 @@
     2. Create a new email.
     3. Put `ECA Instructors` in the **To:** field.
     4. Roll over the DL.
-    5. Carefully single click the double down arrows.
+    5. Carefully single click the double down arrows. This expands the DL to all its emails.
     6. Select all the new email objects and copy.
     7. Create a new file in the class dir.
     8. Paste all the emails as text.
-    9. It should be in the form `Fistname Lastname <fastname@expedia.com>; Firstname2 Lastname2 <fastname2@expedia.com>
+    9. It should be in the form `Fistname Lastname <fastname@expedia.com>; Firstname2 Lastname2 <fastname2@expedia.com>`
 * Put the 
     1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
     2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
