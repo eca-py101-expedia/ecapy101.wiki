@@ -17,24 +17,22 @@
     4. Roll over the DL.
     5. Carefully single click the double down arrows. This expands the DL to all its emails.
     6. Select all the new email objects and copy.
-    7. Create a new file in the class dir.
+* Create a new file in the class dir.
     8. Paste all the emails as text.
     9. It should be in the form `Fistname Lastname <fastname@expedia.com>; Firstname2 Lastname2 <fastname2@expedia.com>`
-* Put the 
-    1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
-    2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
 
-###### Implement the steps.
-* Create a new module.
-    1. Back to the new `scripts` directory in your class folder.
-    2. Make a `hello_world.py` and implement it.
-    3. Navigate to the `scripts` directory from terminal and test the `hello_world.py`
-* Test run it.
-    1. [readthedocs](https://docs.python.org/2/faq/windows.html) about running python scripts on windows.
-    2. Navigate to C:\
+###### Transforming the emails to tabular form.
 
-       `cd \`
-    3. `hello_world.py`
+| First Name    | Last name     | Email                 |
+| ------------- | ------------- |-----------------------|
+| Fistname      | Lastname      | fastname@expedia.com  |
+| Fistname2     | Lastname2     | fastname2@expedia.com |
+
+* We are missing...
+   1. A header row.
+   2. Single entry per line.
+   3. Split on firstname / lastname.
+   4. Extract email from <>.
 
 ***
 [[ Prev | week04_topic05 ]] | [[ Next | week04_topic07 ]]
