@@ -5,14 +5,22 @@
 
 > Before laying out a new script you need to learn the basics of **reading** and **writing to a file.
 
-###### Layout the script.
-* Navigate to the system variables editor.
-    1. start menu
-    2. right-click **my computer**
-    3. *properties*
-    4. *advanced system properties*
-    5. *Environment Variables*
-* Add the directory to the path for the local user.
+###### Parsing expedia DL email lists.
+* Navigate to your class directory in cmd prompt / terminal.
+    1. start
+    2. cmd
+    3. cd c:\<path>\<to>\<your>\class
+* Copy the email objects from outlook.
+    1. Start outlook.
+    2. Create a new email.
+    3. Put `ECA Instructors` in the **To:** field.
+    4. Roll over the DL.
+    5. Carefully single click the double down arrows.
+    6. Select all the new email objects and copy.
+    7. Create a new file in the class dir.
+    8. Paste all the emails as text.
+    9. It should be in the form `Fistname Lastname <fastname@expedia.com>; Firstname2 Lastname2 <fastname2@expedia.com>
+* Put the 
     1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
     2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
 
