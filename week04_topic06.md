@@ -9,7 +9,7 @@
 * Navigate to your class directory in cmd prompt / terminal.
     1. start
     2. cmd
-    3. cd c:\<path>\<to>\<your>\class
+    3. cd `c:\<path>\<to>\<your>\class`
 * Copy the email objects from outlook.
     1. Start outlook.
     2. Create a new email.
