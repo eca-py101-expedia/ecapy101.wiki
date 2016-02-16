@@ -4,4 +4,4 @@
 * [Week 2](https://github.com/mschober/ecapy101/tree/master/week2) - [wiki](week02)
 * [Week 3](https://github.com/mschober/ecapy101/tree/master/week3) - [wiki](week03)
 * [Week 4](https://github.com/mschober/ecapy101/tree/master/week4) - [wiki](week04)
-* [Week 5](https://github.com/mschober/ecapy101/tree/master/week4) - [wiki](week05)
+* [Week 5](https://github.com/mschober/ecapy101/tree/master/week5) - [wiki](week05)
