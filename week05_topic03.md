@@ -1,4 +1,4 @@
-## :ram: : File I/O
+## :ram: File I/O
 
 ###### Reading from a file in python.
 
