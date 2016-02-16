@@ -1,4 +1,4 @@
-## :wolf: Step 4: Has a shortcut on the desktop.
+## :ram: Step 4: Has a shortcut on the desktop.
 
 ###### Need to create a new shortcut.
 * Create a new shortcut.
@@ -37,4 +37,4 @@ if __name__ == '__main__':
 
 
 ***
-[[ Prev | week04_topic04 ]] | [[ Next | week04_topic06 ]]
+[[ Next | week05_topic02 ]]
