@@ -1,4 +1,4 @@
-## :wolf: File I/O
+## :ram: : File I/O
 
 ###### Reading from a file in python.
 
@@ -26,4 +26,4 @@
     3. `hello_world.py`
 
 ***
-[[ Prev | week04_topic06 ]] | [[ Next | week04_topic08 ]]
+[[ Prev | week05_topic02 ]] | [[ Next | week05_topic04 ]]
