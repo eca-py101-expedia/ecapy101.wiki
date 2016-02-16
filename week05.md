@@ -5,4 +5,3 @@
 * [[ Topic 4 | week05_topic04 ]] - Step 6: Convert emails to table.
 * [[ Topic 5 | week05_topic05 ]] - 
 * [[ Topic 6 | week05_topic06 ]] - 
-* [[ Topic 7 | week04_topic07 ]] - Homework
