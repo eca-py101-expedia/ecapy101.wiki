@@ -68,7 +68,7 @@ lines_to_write = '''
 See spot foam from the mouth.
 Run from spot run!
 See spot bite.
-Cry cry cry.
+Cry cry die.
 '''
 with open('example_write.txt', 'a') as the_file:
     the_file.write(lines_to_write)
