@@ -24,6 +24,9 @@ with open('example_read.txt', 'r') as the_file:
    print the_files.readlines()
 ```
 
+* Try both now and note the difference between the two.
+
+
 ###### Writing to a file in python.
 
 
