@@ -57,17 +57,22 @@ with open('example_write.txt', 'w') as the_file:
     the_file.writelines(lines)
 ```
 
-###### Appending to a file.
-* Create a new module.
-    1. Back to the new `scripts` directory in your class folder.
-    2. Make a `hello_world.py` and implement it.
-    3. Navigate to the `scripts` directory from terminal and test the `hello_world.py`
-* Test run it.
-    1. [readthedocs](https://docs.python.org/2/faq/windows.html) about running python scripts on windows.
-    2. Navigate to C:\
+* Try fixing the output to be prettier for the `writelines` example.
 
-       `cd \`
-    3. `hello_world.py`
+###### Appending to a file.
+* What about telling the rest of the spot story?
+* Appending to a file is easy by switching the `'w'` to an append flag `'a'`.
+
+```python
+See spot foam from the mouth.
+Run from spot run!
+See spot bite.
+Cry cry cry.
+'''
+with open('example_write.txt', 'a') as the_file:
+    the_file.write(lines_to_write)
+```
+
 
 ***
 [[ Prev | week05_topic01 ]] | [[ Next | week05_topic03 ]]
