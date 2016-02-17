@@ -1,25 +1,27 @@
 ## :ram: Step 7: Using python to slice and dice text
+> The objective for this text manipulation is to produce a csv that can be imported by another email program.
 
 ###### A header row.
-> One of the first really helpful features of programming is the ability to manipulate otherwise unmanageable amounts of text. Already with the help of word processors, text editors, email clients, and ultimately browsers and most of the internet infrastructure we interact with text parsing. You are most likely comfortable with the find/replace pattern available in most editors. Wouldn't it be nice to find and replace text in several files? Even if this does not entirely intrigue you it will allow us to practice our basic tools and introduce a new tool! **File I/O.**
+* The schema of the file in this case is straight forward.
 
-> Before laying out a new script you need to learn the basics of **reading** and **writing to a file.
+`First name | Last name | email`
+
+* To achieve this part just write the first row as a header.
+* Take a stab at using File I/O to create a file and write a header row.
+* You should use the `'w'` flag to create a file if it does not exist.
 
 ###### Single entry per line.
-* Navigate to your class directory in cmd prompt / terminal.
-    1. start
-    2. cmd
-    3. `cd c:\<path>\<to>\<your>\class`
-* Copy the email objects from outlook.
-    1. Start outlook.
-    2. Create a new email.
-    3. Put `ECA Instructors` in the **To:** field.
-    4. Roll over the DL.
-    5. Carefully single click the double down arrows. This expands the DL to all its emails.
-    6. Select all the new email objects and copy.
-* Create a new file in the class dir.
-    8. Paste all the emails as text.
-    9. It should be in the form `Fistname Lastname <fastname@expedia.com>; Firstname2 Lastname2 <fastname2@expedia.com>`
+* In this step the long string needs to be split into individual lines.
+* If you are thinking in terms of functions what is the input and what is the output?
+
+```python
+def convert_string_of_emails_to_list_of_emails(outlook_dl_string):
+    """
+    Converts incoming string of emails into a list by splitting semi-colons into new lines.
+    """
+    
+    return list_of_name_mail_combinations
+```
 
 ###### Split on firstname / lastname.
 
