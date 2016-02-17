@@ -64,6 +64,7 @@ with open('example_write.txt', 'w') as the_file:
 * Appending to a file is easy by switching the `'w'` to an append flag `'a'`.
 
 ```python
+lines_to_write = '''
 See spot foam from the mouth.
 Run from spot run!
 See spot bite.
