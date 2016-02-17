@@ -28,7 +28,20 @@ with open('example_read.txt', 'r') as the_file:
 
 
 ###### Writing to a file in python.
+* Writing to a file is very similar to reading.
+* The `'w'` flag needs to specified for write permissions.
+* If the files doesn't exist it will create it.
 
+```python
+lines_to_write = '''
+This is a sample sentence.
+It is used for reading from a fil in python.
+A couple of sentences will do.
+See spot run.
+'''
+with open('example_write.txt', 'w') as the_file:
+    the_file.write(lines_to_write)
+```
 
 ###### Appending to a file.
 * Create a new module.
