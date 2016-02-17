@@ -74,6 +74,8 @@ with open('example_write.txt', 'a') as the_file:
     the_file.write(lines_to_write)
 ```
 
+* This is File I/O 101.
+* Its basic and there is way more to know but, it will suffice for now.
 
 ***
 [[ Prev | week05_topic01 ]] | [[ Next | week05_topic03 ]]
