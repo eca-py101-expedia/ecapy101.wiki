@@ -21,7 +21,7 @@ with open('example_read.txt', 'r') as the_file:
 
 ```python
 with open('example_read.txt', 'r') as the_file:
-   print the_files.readlines()
+   print the_file.readlines()
 ```
 
 * Try both now and note the difference between the two.
