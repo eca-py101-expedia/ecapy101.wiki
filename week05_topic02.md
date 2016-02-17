@@ -1,17 +1,31 @@
 ## :ram: File I/O
 
 ###### Reading from a file in python.
+* Python is designed to work closely with the operating system and files.
+    1. Navigate to your class directory in a windowed explorer.
+    2. Right click -> new text file -> example_read.txt
+    3. Open the `example_read.txt` and save 5 short sentences in it.
+    4. Now navigate to the class directory in a terminal.
+    5. Start a python interactive shell with `python`
+
+* There are no imports necessary to read a file in python.
+* It has two defaults when reading text from a file.
+* Reading the whole file as a stream.
+
+```python
+with open('example_read.txt', 'r') as the_file:
+    print the_file.read()
+```
+
+* Or as a list of lines.
+
+```python
+with open('example_read.txt', 'r') as the_file:
+   print the_files.readlines()
+```
 
 ###### Writing to a file in python.
-* Navigate to the system variables editor.
-    1. start menu
-    2. right-click **my computer**
-    3. *properties*
-    4. *advanced system properties*
-    5. *Environment Variables*
-* Add the directory to the path for the local user.
-    1. Create a new user variable 'SCRIPTS_HOME' value: C:\<path>\<to>\<yourclass>\scripts (<--- **paste**)
-    2. Append to the users %PATH% variable: *%PYTHON27_HOME%;%PYTHON27_HOME%\Scripts***;%SCRIPTS_HOME%**
+
 
 ###### Appending to a file.
 * Create a new module.
