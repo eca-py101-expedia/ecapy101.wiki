@@ -43,6 +43,20 @@ with open('example_write.txt', 'w') as the_file:
     the_file.write(lines_to_write)
 ```
 
+* You can also write a list of lines as well.
+
+```python
+lines = []
+lines.append('See spot run')
+lines.append('Run spot run')
+lines.append('See spot jump')
+lines.append('You get the picture')
+print lines
+
+with open('example_write.txt', 'w') as the_file:
+    the_file.writelines(lines)
+```
+
 ###### Appending to a file.
 * Create a new module.
     1. Back to the new `scripts` directory in your class folder.
