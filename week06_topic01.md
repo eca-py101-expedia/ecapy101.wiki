@@ -47,10 +47,10 @@ with open('example_write.txt', 'w') as the_file:
 
 ```python
 lines = []
-lines.append('See spot run')
-lines.append('Run spot run')
-lines.append('See spot jump')
-lines.append('You get the picture')
+lines.append('See spot run\n')
+lines.append('Run spot run\n')
+lines.append('See spot jump\n')
+lines.append('You get the picture\n')
 print lines
 
 with open('example_write.txt', 'w') as the_file:
