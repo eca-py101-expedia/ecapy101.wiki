@@ -7,4 +7,4 @@
 * [Week 5](https://github.com/eca-py101-expedia/ecapy101/tree/master/week5) - [wiki](week05)
 * [Week 6](https://github.com/eca-py101-expedia/ecapy101/tree/master/week6) - [wiki](week06)
 * [Week 7](https://github.com/eca-py101-expedia/ecapy101/tree/master/week7) - [wiki](week07)
-* [Week 8](../week8) - [wiki](week08)
+* [Week 8](../tree/master/week8) - [wiki](week08)
