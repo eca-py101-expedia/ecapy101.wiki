@@ -10,6 +10,8 @@
 
 `fname,lname,email`
 
+> This is the first step in our script so *DON'T* just copy paste out of the doc. You want to write the python code that will consistently produce the header row when running.
+
 * To achieve this part just write the first row as a header.
 * Take a stab at using File I/O to create a file and write a header row.
 * You should use the `'w'` flag to create a file if it does not exist.
