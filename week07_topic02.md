@@ -15,6 +15,21 @@
 * To achieve this part just write the first row as a header.
 * Take a stab at using File I/O to create a file and write a header row.
 * You should use the `'w'` flag to create a file if it does not exist.
+* In the first pass you can do this step in a script format.
+* After you get it working put the step into a function so it can be called when necessary.
+
+```
+with open('emails.txt', 'w') as the_file:
+    the_file.write("fname,lname,email")
+```
+
+* As a function.
+
+```
+def write_header(fname):
+    with open(fname, 'w') as the_file:
+        the_file.write("fname,lname,email")
+```
 
 ###### Single entry per line.
 * In this step the long string needs to be split into individual lines.
