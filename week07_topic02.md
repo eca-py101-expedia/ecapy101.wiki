@@ -39,4 +39,4 @@ def convert_string_of_emails_to_list_of_emails(outlook_dl_string):
 ###### Extract email from <>.
 
 ***
-[[ Prev | week06_topic02 ]] | [[ Next | week06_topic03 ]]
+[[ Prev | week07_topic01 ]]
