@@ -4,5 +4,8 @@
 * [[ Week 3 | week03 ]]
 * [[ Week 4 | week04 ]]
 * [[ Week 5 | week05 ]]
+* [[ Week 6 | week06 ]]
+* [[ Week 7 | week07 ]]
+* [[ Week 8 | week08 ]]
 
 [raw](https://raw.githubusercontent.com/wiki/mschober/ecapy101/Home.md)
