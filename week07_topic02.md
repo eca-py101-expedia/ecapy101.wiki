@@ -6,6 +6,10 @@
 
 `First name | Last name | email`
 
+> The schema above is given as a table format with `|` (pipes) given to separate the fields. For adding a header to a csv what needs to go into the file is a csv header like so...
+
+`fname,lname,email`
+
 * To achieve this part just write the first row as a header.
 * Take a stab at using File I/O to create a file and write a header row.
 * You should use the `'w'` flag to create a file if it does not exist.
