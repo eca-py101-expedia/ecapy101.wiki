@@ -40,6 +40,7 @@ def convert_string_of_emails_to_list_of_emails(outlook_dl_string):
     """
     Converts incoming string of emails into a list by splitting semi-colons into new lines.
     """
+    #Need to transform this guy ---> outlook_dl_string and set it to this guy ---> list_of_name_mail_combinations
     return list_of_name_mail_combinations
 ```
 
