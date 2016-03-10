@@ -6,7 +6,7 @@
 
 `First name | Last name | email`
 
-> The schema above is given as a table format with `|` (pipes) given to separate the fields. For adding a header to a csv what needs to go into the file is a csv header like so...
+> The schema above is given as a table format with `|` (pipes) given to separate the fields. For adding a header to a csv what needs to go into the file is...
 
 `fname,lname,email`
 
@@ -16,13 +16,13 @@
 * Take a stab at using File I/O to create a file and write a header row.
 * You should use the `'w'` flag to create a file if it does not exist.
 * In the first pass you can do this step in a script format.
-* After you get it working put the step into a function so it can be called when necessary.
 
 ```
 with open('emails.txt', 'w') as the_file:
     the_file.write("fname,lname,email")
 ```
 
+* After you get it working put the step into a function so it can be called when necessary.
 * As a function.
 
 ```
