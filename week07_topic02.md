@@ -53,6 +53,16 @@ def convert_string_of_emails_to_list_of_emails(outlook_dl_string):
     return list_of_name_mail_combinations
 ```
 
+* This is nice, but we have some whitespace problems.
+* To fix this we can use a handy function on the string class called `.strip()`
+
+```python
+emails = convert_string_of_emails_to_list_of_emails("<the emails>")
+clean_emails = []
+for email in emails:
+    clean_emails = email.strip()
+```
+
 ###### Split on firstname / lastname.
 
 | First Name    | Last name     | Email                 |
